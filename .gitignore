@@ -1,0 +1,30 @@
+# AWS credentials
+*.pem
+*.key
+credentials
+.aws/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Temp files
+*.log
+*.tmp
+iam_policy.json
